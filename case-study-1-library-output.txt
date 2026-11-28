@@ -1,0 +1,26 @@
+===== LIBRARY BOOK MANAGEMENT SYSTEM =====
+1. Add Book
+2. View Books
+3. Search Book
+4. Update Book Status
+5. Delete Book
+6. Exit
+Enter your choice: 1
+Enter Book ID: 201
+Enter Book Title: Python Crash Course
+Enter Author Name: Eric Matthes
+Enter Category: Programming
+Book added successfully!
+
+Enter your choice: 2
+
+LIBRARY BOOK RECORDS
+(201, 'Python Crash Course', 'Eric Matthes', 'Programming', 'Available')
+
+Enter your choice: 4
+Enter Book ID to update status: 201
+Enter New Status (Available / Issued): Issued
+Book status updated successfully!
+
+Enter your choice: 6
+Thank you for using the Library Management System!
