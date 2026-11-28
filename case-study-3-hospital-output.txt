@@ -1,0 +1,21 @@
+===== HOSPITAL PATIENT RECORD SYSTEM =====
+1. Add Patient
+2. View Patients
+3. Search Patient
+4. Update Patient
+5. Delete Patient
+6. Exit
+Enter your choice: 1
+Enter Patient ID: 301
+Enter Patient Name: Vikram
+Enter Age: 34
+Enter Ailment / Diagnosis: Viral Fever
+Enter Assigned Doctor: Dr. Rao
+Patient registered successfully!
+
+Enter your choice: 3
+Enter Patient ID to search: 301
+Patient Details: (301, 'Vikram', 34, 'Viral Fever', 'Dr. Rao')
+
+Enter your choice: 6
+Thank you for using the Hospital Record System!
