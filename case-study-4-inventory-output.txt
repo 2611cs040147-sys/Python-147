@@ -1,0 +1,21 @@
+===== INVENTORY & STOCK MANAGEMENT SYSTEM =====
+1. Add Item
+2. View Inventory
+3. Search Item
+4. Update Stock
+5. Delete Item
+6. Exit
+Enter your choice: 1
+Enter Item ID: 401
+Enter Item Name: Wireless Mouse
+Enter Quantity: 50
+Enter Unit Price: 599.0
+Item added to inventory successfully!
+
+Enter your choice: 2
+
+INVENTORY STOCK RECORDS
+(401, 'Wireless Mouse', 50, 599.0)
+
+Enter your choice: 6
+Thank you for using the Inventory System!
